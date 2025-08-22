@@ -132,3 +132,18 @@ dmypy.json
 output/
 debug.sh
 data/
+
+# Claude settings
+.claude/*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing artifacts
+test-results/
+.benchmarks/
